@@ -1,0 +1,23 @@
+name: Pass Output Between Jobs
+
+on: workflow_dispatch
+
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Version
+        id: get_version
+        run: echo "app_version=1.0.0" >> $GITHUB_OUTPUT
+
+    outputs:
+      version: ${{ steps.get_version.outputs.app_version }}
+
+  deploy:
+    needs: job1
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy Application
+        run: echo "Deploying version ${{ needs.job1.outputs.version }}"
