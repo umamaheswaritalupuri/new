@@ -1,1 +1,1 @@
-[![Share data between jobs](https://github.com/umamaheswaritalupuri/new/actions/workflows/blank.yml/badge.svg?branch=main)](https://github.com/umamaheswaritalupuri/new/actions/workflows/blank.yml)
+[![Share data between jobs](https://github.com/umamaheswaritalupuri/new/actions/workflows/blank.yml/badge.svg?event=push)](https://github.com/umamaheswaritalupuri/new/actions/workflows/blank.yml)
